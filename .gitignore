@@ -1,0 +1,50 @@
+# 本地环境与凭据
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 依赖、构建和语言缓存
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 本地测试源码及报告
+tests/
+__tests__/
+*.test.*
+*.spec.*
+test_*.py
+*_test.py
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+.playwright-mcp/
+
+# 站点规则、运行数据和诊断产物
+data/
+/output/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+.DS_Store

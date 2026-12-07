@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-learning-backend"
+version = "0.1.0"
+description = "影视站点解析 Agent 的 FastAPI 服务"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.141,<0.142",
+  "scalar-fastapi>=1.8,<2",
+  "uvicorn>=0.40,<0.41",
+  "httpx>=0.28,<1",
+  "beautifulsoup4>=4.13,<5",
+  "playwright>=1.58,<2",
+  "python-dotenv>=1,<2",
+  "cryptography>=46,<48",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=9,<10",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+"app.site_agent.adapters" = ["*.mjs"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
